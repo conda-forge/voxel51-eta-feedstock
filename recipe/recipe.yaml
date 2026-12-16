@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: voxel51-eta
-  version: "0.17.0"
+  version: "0.17.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: ef343a5e4b74bec51e7bb2289936a9516f172abf17e999da61e5ad663f0d537a
+  sha256: 71e6ed44cdb30f7440556199daa3a0cbe401aac979601f10ee67e081c12bd0e3
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
